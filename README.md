@@ -1,21 +1,21 @@
-# Sistema de Gestión de Mascotas
+Sistema de Gestión de Mascotas
 
-##  Tarea Semana 3.
-# Estudiante: Cristian Mauricio Ortiz Bermeo
-# Docente: Ing. Julio César Hurtado Jerves
-# Paralelo: D
+ Tarea Semana 3.
+Estudiante: Cristian Mauricio Ortiz Bermeo
+Docente: Ing. Julio César Hurtado Jerves
+Paralelo: D
 
-##  Descripción de los Programas Desarrollados
+ Descripción de los Programas Desarrollados
 
-### Programa 1: Programación Tradicional
+Programa 1: Programación Tradicional
 Este programa se desarrolla siguiendo un enfoque procedural. Utiliza funciones independientes para registrar los datos de una mascota ingresados por teclado y para mostrar la información de forma organizada en pantalla. Los datos se pasan entre funciones mediante parámetros y valores de retorno. No se utilizan clases ni objetos, solo variables y funciones.
 
-### Programa 2: Programación Orientada a Objetos (POO)
+Programa 2: Programación Orientada a Objetos (POO)
 Este programa utiliza el paradigma orientado a objetos mediante una clase llamada `Mascota`. La clase contiene los atributos `nombre`, `especie` y `edad`, así como los métodos `mostrar_informacion()` y `hacer_sonido()`. En el programa principal se crean dos objetos de tipo `Mascota`, cada uno con sus propios datos, y se ejecutan sus métodos para mostrar la información registrada.
 
 ---
 
-##  Reflexión: Diferencias entre la Programación Tradicional y la Programación Orientada a Objetos
+ Reflexión: Diferencias entre la Programación Tradicional y la Programación Orientada a Objetos
 
 Al desarrollar ambos programas para resolver el mismo problema, pude identificar las siguientes diferencias:
 
@@ -28,3 +28,4 @@ Al desarrollar ambos programas para resolver el mismo problema, pude identificar
 - Mantenimiento: Si necesito cambiar algo sobre la mascota, por ejemplo agregar un nuevo dato, en la POO solo lo modifico en la clase y todos los objetos se ven afectados. En la programación tradicional tendría que revisar cada función que trabaja con esa información.
 
 En conclusión, ambos enfoques resuelven el problema, pero la Programación Orientada a Objetos ofrece una estructura más clara, ordenada y fácil de ampliar, especialmente cuando los proyectos crecen en tamaño y complejidad.
+
